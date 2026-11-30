@@ -899,9 +899,6 @@
       "items": {
           "type": "string"
       }
-    },
-    "isAiGenerated": {
-        "type": "boolean"
     }
   },
   "additionalProperties": false
