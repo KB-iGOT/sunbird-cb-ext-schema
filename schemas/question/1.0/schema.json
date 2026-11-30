@@ -652,6 +652,9 @@
     },
     "totalMarks": {
       "type": "number"
+    },
+    "isAiGenerated": {
+      "type": "boolean"
     }
   },
   "additionalProperties": false
