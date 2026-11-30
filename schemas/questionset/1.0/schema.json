@@ -218,7 +218,9 @@
           "Other"
         ]
       },
-      "default": ["English"]
+      "default": [
+        "English"
+      ]
     },
     "languageCode": {
       "type": "array"
@@ -229,19 +231,19 @@
     "framework": {
       "type": "string"
     },
-    "subject" : {
+    "subject": {
       "type": "array"
     },
-    "medium" : {
+    "medium": {
       "type": "array"
     },
-    "board" : {
+    "board": {
       "type": "string"
     },
-    "gradeLevel" : {
+    "gradeLevel": {
       "type": "array"
     },
-    "topic" : {
+    "topic": {
       "type": "array"
     },
     "boardIds": {
@@ -507,7 +509,7 @@
       ],
       "default": "No"
     },
-    "bloomsLevel" : {
+    "bloomsLevel": {
       "description": "Cognitive processes involved to answer the question set.",
       "type": "string",
       "enum": [
@@ -655,7 +657,7 @@
     "accessibility": {
       "type": "array",
       "items": {
-          "type": "object"
+        "type": "object"
       }
     },
     "outcomeDeclaration": {
@@ -673,12 +675,18 @@
       "properties": {
         "enabled": {
           "type": "string",
-          "enum": ["Yes","No"],
+          "enum": [
+            "Yes",
+            "No"
+          ],
           "default": "No"
         },
         "autoBatch": {
           "type": "string",
-          "enum": ["Yes","No"],
+          "enum": [
+            "Yes",
+            "No"
+          ],
           "default": "No"
         }
       },
@@ -732,27 +740,27 @@
       "default": 5
     },
     "secureSettings": {
-        "type": "object",
-        "properties": {
-          "version": {
-            "type": "number",
-            "default": 1
-          },
-          "organisation": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          },
-          "isVerifiedKarmayogi": {
-            "type": "string",
-            "default": "Yes",
-            "enum": [
-                "Yes",
-                "No"
-            ]
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "number",
+          "default": 1
+        },
+        "organisation": {
+          "type": "array",
+          "items": {
+            "type": "string"
           }
+        },
+        "isVerifiedKarmayogi": {
+          "type": "string",
+          "default": "Yes",
+          "enum": [
+            "Yes",
+            "No"
+          ]
         }
+      }
     },
     "courseCategory": {
       "type": "string",
@@ -770,8 +778,8 @@
         "Endline Assessment"
       ]
     },
-    "assessmentType" : {
-      "type" : "string",
+    "assessmentType": {
+      "type": "string",
       "enum": [
         "questionWeightage",
         "optionalWeightage",
@@ -804,7 +812,7 @@
     "sectionLevelDefinition": {
       "type": "object"
     },
-    "sectionalPassPercentage" : {
+    "sectionalPassPercentage": {
       "type": "string",
       "enum": [
         "Yes",
@@ -864,7 +872,7 @@
     "referenceNodes": {
       "type": "array",
       "items": {
-         "type": "object"
+        "type": "object"
       }
     },
     "contextCategory": {
@@ -889,16 +897,19 @@
       }
     },
     "isMandatory": {
-        "type": "boolean"
-    },  
+      "type": "boolean"
+    },
     "coolOffPeriod": {
-        "type": "number"
+      "type": "number"
     },
     "targetAudiences": {
       "type": "array",
       "items": {
-          "type": "string"
+        "type": "string"
       }
+    },
+    "isAiGenerated": {
+      "type": "boolean"
     }
   },
   "additionalProperties": false
