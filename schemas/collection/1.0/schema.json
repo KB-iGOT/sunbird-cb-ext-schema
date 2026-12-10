@@ -1578,6 +1578,9 @@
     },
     "trainingPlan_v2": {
       "type": "object"
+    },
+    "isScorm": {
+        "type": "boolean"
     }
   }
 }

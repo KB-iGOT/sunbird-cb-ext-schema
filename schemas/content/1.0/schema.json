@@ -1611,6 +1611,9 @@
         },
         "canUploadResource": {
             "type": "boolean"
+        },
+        "isScorm": {
+            "type": "boolean"
         }
     }
 }
