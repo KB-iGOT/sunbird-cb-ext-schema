@@ -1459,6 +1459,35 @@
             "type": "number",
             "default": 200
         },
+        "sessionResources": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "identifier": {
+                        "type": "string"
+                    },
+                    "artifactUrl": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string"
+                    },
+                    "creatorName": {
+                        "type": "string"
+                    },
+                    "sourceProgramId": {
+                        "type": "string"
+                    },
+                    "sourceSessionId": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
         "programDuration": {
             "type": "number"
         },
