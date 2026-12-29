@@ -388,6 +388,14 @@
       "type": "object",
       "description": "External Property"
     },
+    "scenario": {
+      "type": "string",
+      "description": "Optional context/situation text shown above the question, used by Open Text and other scenario-based questions."
+    },
+    "isRationaleMandatory": {
+      "type": "boolean",
+      "description": "For non-OTQ types, whether the learner's rationale is mandatory and AI-evaluated. Not applicable to OTQ, where rationale is always mandatory by definition."
+    },
     "answer": {
       "type": "string",
       "description": "External Property"
@@ -437,7 +445,8 @@
         "MCQ-SCA",
         "MTF",
         "MCQ-SCA-TF",
-        "MCQ-MCA-W"
+        "MCQ-MCA-W",
+        "OTQ"
       ]
     },
     "scoringMode": {
