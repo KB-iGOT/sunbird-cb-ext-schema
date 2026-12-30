@@ -713,6 +713,38 @@
     "minimumPassPercentage": {
       "type": "number"
     },
+    "aiEvaluationParameters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion": {
+            "type": "string"
+          },
+          "criterionLabel": {
+            "type": "string"
+          },
+          "weightage": {
+            "type": "number"
+          },
+          "descriptionLabel": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "scoringGuide": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "criterion",
+          "weightage"
+        ],
+        "additionalProperties": false
+      },
+      "default": []
+    },
     "additionalKeywords": {
       "type": "array",
       "items": {
